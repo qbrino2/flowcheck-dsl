@@ -113,6 +113,15 @@ Weighted progress of the **whole project excluding the video**:
 
 Project went from ≈7.5% (6 concepts, everything else empty) to ≈81% in this session.
 
+> **Update 2026-11-28.** Done since this table: §7.1 + §7.3 (sandbox: 3 valid + 6 invalid,
+> +4%), §7.2 (scopes for `Task`/`Decision.responsible` and `Assignment.user/role` →
+> 7 scopes in total), §7.4 (tests, +10%). Tests live in solution `flowcheck.tests`
+> (tests facet), model `flowcheck.tests@tests`: `DetectsErrors` + `ReasonerInferences`,
+> **36 tests, all green** (run config "FlowCheck tests", or right-click the model → Run tests).
+> Gotcha: an expected-message text must include the severity prefix
+> (`Error: [reasoner] …`); the test runtime compares the message exactly.
+> **Progress ≈ 95%.** Still open: §7.5 (optional), §7.6 GitHub, §7.7 PDF, video.
+
 **Remaining work, in recommended order** (details in §7):
 1. Small fixes in PurchaseFlow (5 min) — §7.1
 2. Sandbox: 2 more valid + ≥3 invalid models (25 min) — §7.3

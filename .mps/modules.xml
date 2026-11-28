@@ -4,6 +4,7 @@
     <projectModules>
       <modulePath path="$PROJECT_DIR$/languages/flowcheck/flowcheck.mpl" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/flowcheck.sandbox/flowcheck.sandbox.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/flowcheck.tests/flowcheck.tests.msd" folder="" />
     </projectModules>
   </component>
 </project>
