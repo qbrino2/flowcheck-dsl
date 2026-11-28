@@ -139,7 +139,7 @@
         </node>
         <node concept="Xjd7I" id="2s0vYoqqQqB" role="Xjd7O">
           <property role="Xjd7J" value="2s0vYoqjaS3/gt" />
-          <property role="Xjd7G" value="100" />
+          <property role="Xjd7G" value="500" />
           <ref role="Xjd7H" node="2s0vYoqpNcp" resolve=" amount" />
         </node>
       </node>
