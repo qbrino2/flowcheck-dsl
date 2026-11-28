@@ -30,10 +30,10 @@ genera un informe JSON.
 | Lenguaje (structure, editor, constraints, typesystem, textGen) | `languages/flowcheck/` |
 | Código del razonador (copia legible) | `docs/reasoner/FlowAnalyzer.java` |
 | Ejemplos: 3 válidos y 6 inválidos | `solutions/flowcheck.sandbox/` → modelo `flowcheck.sandbox.examples` |
-| Tests (`jetbrains.mps.lang.test`, 36 tests) | `solutions/flowcheck.tests/` → modelo `flowcheck.tests@tests` |
+| Tests (`jetbrains.mps.lang.test`, 40 tests) | `solutions/flowcheck.tests/` → modelo `flowcheck.tests@tests` |
 | Verificador de modelos (solo lectura) | `docs/tools/inspect_mps.py` |
 
 ## Probarlo
 - **Ejemplos:** abrir `Valid1_PurchaseFlow` (sin errores) y `Invalid1…6` (cada uno muestra un
   tipo de error). Clic derecho en el modelo → *Preview Generated Text* para ver el JSON.
-- **Tests:** clic derecho en el modelo `flowcheck.tests@tests` → *Run tests* (36 en verde).
+- **Tests:** clic derecho en el modelo `flowcheck.tests@tests` → *Run tests* (40 en verde).
