@@ -562,11 +562,23 @@ public class FlowAnalyzer {
     return "[" + out + "]";
   }
 
+  /** Readable label for report items: unnamed nodes (transitions, conditions) get a description. */
+  public static String label(SNode n) {
+    String k = kind(n);
+    if (k.equals("Transition")) {
+      return name(endpoint(n, "source")) + " -> " + name(endpoint(n, "target"));
+    }
+    if (k.equals("Condition")) {
+      return "condition on " + name(ref(n, "variable"));
+    }
+    return name(n);
+  }
+
   public static String reportJson(Report rep) {
     String out = "";
     for (int i = 0; i < rep.size(); i++) {
       out = out + (i == 0 ? "" : ",\n") + "        {\"severity\": " + quote(rep.isError(i) ? "error" : "warning")
-          + ", \"element\": " + quote(name(rep.node(i))) + ", \"message\": " + quote(rep.message(i)) + "}";
+          + ", \"element\": " + quote(label(rep.node(i))) + ", \"message\": " + quote(rep.message(i)) + "}";
     }
     return "[\n" + out + "\n      ]";
   }

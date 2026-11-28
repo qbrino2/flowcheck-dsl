@@ -117,7 +117,9 @@ Project went from ≈7.5% (6 concepts, everything else empty) to ≈81% in this 
 > +4%), §7.2 (scopes for `Task`/`Decision.responsible` and `Assignment.user/role` →
 > 7 scopes in total), §7.4 (tests, +10%). Tests live in solution `flowcheck.tests`
 > (tests facet), model `flowcheck.tests@tests`: `DetectsErrors` + `ReasonerInferences`,
-> **36 tests, all green** (run config "FlowCheck tests", or right-click the model → Run tests).
+> **40 tests, all green** (run config "FlowCheck tests", or right-click the model → Run tests).
+> Also done: §7.5 (`FlowAnalyzer.label()`: JSON shows `"Approve -> Pay"` / `"condition on approved"`
+> instead of `"?"`) and `ScopesTest`s for the role/user scopes.
 > Gotcha: an expected-message text must include the severity prefix
 > (`Error: [reasoner] …`); the test runtime compares the message exactly.
 > **Progress ≈ 95%.** Still open: §7.5 (optional), §7.6 GitHub, §7.7 PDF, video.
@@ -385,7 +387,9 @@ Java resolves `java.util` / MPS OpenAPI automatically; fix leftovers with Alt+En
   `plugins/mps-testing/languages/languageDesign/jetbrains.mps.lang.test-src.jar`.
   `unzip -p <jar> .../structure/StructureAspectDescriptor.java` lists concepts + aliases;
   `.../intentions/*_Intention.java` gives the exact Alt+Enter menu texts.
-- Compile-check Java before pasting (Windows paths in the classpath!):
+- Compile-check Java before pasting (Windows paths in the classpath!). Use MPS's own JDK 21
+  (`C:\Program Files\JetBrains\MPS 2026.2\jbr\bin\javac.exe`): a JDK 17 `javac` fails with
+  "class file has wrong version 65.0".
   `javac -cp "C:\Program Files\JetBrains\MPS 2026.2\lib\mps-openapi.jar;C:\Program Files\JetBrains\MPS 2026.2\lib\annotations.jar" -d out File.java`
 - Put text on the clipboard: PowerShell `Set-Clipboard -Value @' ... '@`.
 

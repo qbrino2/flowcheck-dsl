@@ -38,7 +38,12 @@
     `loopWithExitStillFinishes`.
 - Qué mostrar: abrir `DetectsErrors` (se ven los `<check … has error … with message …>`),
   clic derecho en el modelo `flowcheck.tests@tests` → Run tests → barra verde
-  (36 tests: 17 has error + 3 has warning + 9 check-for-errors + 7 métodos del razonador).
+  (40 tests: 17 has error + 3 has warning + 9 check-for-errors + 3 scopes + 8 métodos del razonador).
+- Scopes (`ScopesTest`): en la copia de Valid1, `task Request`/`decision Approve` solo ven
+  {Clerk, Manager} y `assign ana` solo ve {ana, luis}, aunque Valid2 (mismo test) tiene otros
+  roles/usuarios → prueba la regla sensible al contexto de §7.2.
+- `jsonNamesUnnamedElements`: el JSON de Invalid4 nombra la transición muerta `Approve -> Pay`
+  y la condición `condition on approved` (antes salía `"?"`).
 - Frase clave: "Los tests convierten cada regla del razonador en una especificación ejecutable:
   si alguien rompe una regla, la barra se pone roja."
 - Screenshot: docs/media/tests-green.png

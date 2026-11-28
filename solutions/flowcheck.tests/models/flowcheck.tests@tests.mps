@@ -25,6 +25,10 @@
       <concept id="7835233914439520906" name="jetbrains.mps.lang.test.structure.AbstractNodeRuleCheckOperation" flags="ng" index="mZCkL">
         <child id="710597951278798299" name="expectedMessage" index="1DMPz9" />
       </concept>
+      <concept id="511191073233700873" name="jetbrains.mps.lang.test.structure.ScopesTest" flags="ng" index="2rqxmr">
+        <reference id="5449224527592117654" name="checkingReference" index="1BTHP0" />
+        <child id="3655334166513314307" name="nodes" index="3KTr4d" />
+      </concept>
       <concept id="1216913645126" name="jetbrains.mps.lang.test.structure.NodesTestCase" flags="lg" index="1lH9Xt">
         <property id="2616911529524314943" name="accessMode" index="3DII0k" />
         <child id="1217501822150" name="nodesToCheck" index="1SKRRt" />
@@ -39,6 +43,9 @@
       </concept>
       <concept id="710597951278798236" name="jetbrains.mps.lang.test.structure.ExpectedMessageContainer" flags="ng" index="1DMPye">
         <property id="710597951278798237" name="text" index="1DMPyf" />
+      </concept>
+      <concept id="3655334166513314291" name="jetbrains.mps.lang.test.structure.ScopesExpectedNode" flags="ng" index="3KTrbX">
+        <reference id="4052780437578824735" name="ref" index="3AHY9a" />
       </concept>
       <concept id="1225978065297" name="jetbrains.mps.lang.test.structure.SimpleNodeTest" flags="ng" index="1LZb2c" />
     </language>
@@ -890,6 +897,9 @@
             <property role="GvXf4" value="true" />
           </node>
         </node>
+        <node concept="3xLA65" id="1HwAKocz6Fo" role="lGtFl">
+          <property role="TrG5h" value="typeErrorsModel" />
+        </node>
       </node>
     </node>
     <node concept="1qefOq" id="1HwAKocov$b" role="1SKRRt">
@@ -1203,6 +1213,46 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="1HwAKocz6Fp" role="1SL9yI">
+      <property role="TrG5h" value="jsonNamesUnnamedElements" />
+      <node concept="3cqZAl" id="1HwAKocz6Fr" role="3clF45" />
+      <node concept="3clFbS" id="1HwAKocz6Fs" role="3clF47">
+        <node concept="3vwNmj" id="1HwAKocz6Ft" role="3cqZAp">
+          <node concept="2OqwBi" id="1HwAKocz6Gk" role="3vwVQn">
+            <node concept="2YIFZM" id="1HwAKocz6FR" role="2Oq$k0">
+              <ref role="1Pybhc" to="wxln:2s0vYoqt2Q1" resolve="FlowAnalyzer" />
+              <ref role="37wK5l" to="wxln:2s0vYoqt3qX" resolve="toJson" />
+              <node concept="3xONca" id="1HwAKocz7EA" role="37wK5m">
+                <ref role="3xOPvv" node="1HwAKocz6Fo" resolve="typeErrorsModel" />
+              </node>
+            </node>
+            <node concept="liA8E" id="1HwAKocz6Gl" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
+              <node concept="Xl_RD" id="1HwAKocz6Gm" role="37wK5m">
+                <property role="Xl_RC" value="\&quot;element\&quot;: \&quot;Approve -&gt; Pay\&quot;" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vwNmj" id="1HwAKocz6Fu" role="3cqZAp">
+          <node concept="2OqwBi" id="1HwAKocz7b1" role="3vwVQn">
+            <node concept="2YIFZM" id="1HwAKocz7a$" role="2Oq$k0">
+              <ref role="1Pybhc" to="wxln:2s0vYoqt2Q1" resolve="FlowAnalyzer" />
+              <ref role="37wK5l" to="wxln:2s0vYoqt3qX" resolve="toJson" />
+              <node concept="3xONca" id="1HwAKocz7EB" role="37wK5m">
+                <ref role="3xOPvv" node="1HwAKocz6Fo" resolve="typeErrorsModel" />
+              </node>
+            </node>
+            <node concept="liA8E" id="1HwAKocz7b2" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
+              <node concept="Xl_RD" id="1HwAKocz7b3" role="37wK5m">
+                <property role="Xl_RC" value="\&quot;element\&quot;: \&quot;condition on approved\&quot;" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="1lH9Xt" id="1HwAKocovCy">
     <property role="3DII0k" value="2hh8MJdVwqX/command" />
@@ -1213,6 +1263,15 @@
         <node concept="Xjd7E" id="1HwAKocovC$" role="Xjd72">
           <ref role="Xjd7F" node="1HwAKocovCA" resolve="ana" />
           <ref role="Xjd7C" node="1HwAKocovCC" resolve="Clerk" />
+          <node concept="2rqxmr" id="1HwAKocz7EI" role="lGtFl">
+            <ref role="1BTHP0" node="1HwAKocovCA" resolve="ana" />
+            <node concept="3KTrbX" id="1HwAKocz7EJ" role="3KTr4d">
+              <ref role="3AHY9a" node="1HwAKocovCA" resolve="ana" />
+            </node>
+            <node concept="3KTrbX" id="1HwAKocz7EK" role="3KTr4d">
+              <ref role="3AHY9a" node="1HwAKocovCB" resolve="luis" />
+            </node>
+          </node>
         </node>
         <node concept="Xjd7E" id="1HwAKocovC_" role="Xjd72">
           <ref role="Xjd7F" node="1HwAKocovCB" resolve="luis" />
@@ -1239,10 +1298,26 @@
           <node concept="26h6nR" id="1HwAKocovCG" role="26h6nL">
             <property role="TrG5h" value="Request" />
             <ref role="Xjd7X" node="1HwAKocovCC" resolve="Clerk" />
+            <node concept="2rqxmr" id="1HwAKocz7EC" role="lGtFl">
+              <node concept="3KTrbX" id="1HwAKocz7ED" role="3KTr4d">
+                <ref role="3AHY9a" node="1HwAKocovCC" resolve="Clerk" />
+              </node>
+              <node concept="3KTrbX" id="1HwAKocz7EE" role="3KTr4d">
+                <ref role="3AHY9a" node="1HwAKocovCD" resolve="Manager" />
+              </node>
+            </node>
           </node>
           <node concept="26h6nQ" id="1HwAKocovCH" role="26h6nL">
             <property role="TrG5h" value="Approve" />
             <ref role="Xjd7X" node="1HwAKocovCD" resolve="Manager" />
+            <node concept="2rqxmr" id="1HwAKocz7EF" role="lGtFl">
+              <node concept="3KTrbX" id="1HwAKocz7EG" role="3KTr4d">
+                <ref role="3AHY9a" node="1HwAKocovCC" resolve="Clerk" />
+              </node>
+              <node concept="3KTrbX" id="1HwAKocz7EH" role="3KTr4d">
+                <ref role="3AHY9a" node="1HwAKocovCD" resolve="Manager" />
+              </node>
+            </node>
           </node>
           <node concept="26h6nR" id="1HwAKocovCI" role="26h6nL">
             <property role="TrG5h" value="Pay" />
