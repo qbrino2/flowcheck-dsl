@@ -189,5 +189,126 @@
       </node>
     </node>
   </node>
+  <node concept="1M2fIO" id="3KfjMcpVxIP">
+    <ref role="1M2myG" to="z439:2s0vYoqjaSc" resolve="Assignment" />
+    <node concept="1N5Pfh" id="3KfjMcpVxIQ" role="1Mr941">
+      <ref role="1N5Vy1" to="z439:2s0vYoqjaSd" resolve="user" />
+      <node concept="3dgokm" id="3KfjMcpVxIR" role="1N6uqs">
+        <node concept="3clFbS" id="3KfjMcpVxIS" role="2VODD2">
+          <node concept="3cpWs6" id="3KfjMcpVxIT" role="3cqZAp">
+            <node concept="2YIFZM" id="3KfjMcpVxIU" role="3cqZAk">
+              <ref role="37wK5l" to="o8zo:4IP40Bi3eAf" resolve="forNamedElements" />
+              <ref role="1Pybhc" to="o8zo:4IP40Bi3e_R" resolve="ListScope" />
+              <node concept="2OqwBi" id="3KfjMcpVxIV" role="37wK5m">
+                <node concept="2OqwBi" id="3KfjMcpVxIW" role="2Oq$k0">
+                  <node concept="2rP1CM" id="3KfjMcpVxIX" role="2Oq$k0" />
+                  <node concept="2Xjw5R" id="3KfjMcpVxIY" role="2OqNvi">
+                    <node concept="1xMEDy" id="3KfjMcpVxIZ" role="1xVPHs">
+                      <node concept="chp4Y" id="3KfjMcpVxJ0" role="ri$Ld">
+                        <ref role="cht4Q" to="z439:7J5FS7XwsD$" resolve="ProcessModel" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3Tsc0h" id="3KfjMcpVxJ1" role="2OqNvi">
+                  <ref role="3TtcxE" to="z439:2s0vYoqjaSy" resolve="users" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1N5Pfh" id="3KfjMcpVxJ2" role="1Mr941">
+      <ref role="1N5Vy1" to="z439:2s0vYoqjaSe" resolve="role" />
+      <node concept="3dgokm" id="3KfjMcpVxJ3" role="1N6uqs">
+        <node concept="3clFbS" id="3KfjMcpVxJ4" role="2VODD2">
+          <node concept="3cpWs6" id="3KfjMcpVxJ5" role="3cqZAp">
+            <node concept="2YIFZM" id="3KfjMcpVxJ6" role="3cqZAk">
+              <ref role="37wK5l" to="o8zo:4IP40Bi3eAf" resolve="forNamedElements" />
+              <ref role="1Pybhc" to="o8zo:4IP40Bi3e_R" resolve="ListScope" />
+              <node concept="2OqwBi" id="3KfjMcpVxJ7" role="37wK5m">
+                <node concept="2OqwBi" id="3KfjMcpVxJ8" role="2Oq$k0">
+                  <node concept="2rP1CM" id="3KfjMcpVxJ9" role="2Oq$k0" />
+                  <node concept="2Xjw5R" id="3KfjMcpVxJa" role="2OqNvi">
+                    <node concept="1xMEDy" id="3KfjMcpVxJb" role="1xVPHs">
+                      <node concept="chp4Y" id="3KfjMcpVxJc" role="ri$Ld">
+                        <ref role="cht4Q" to="z439:7J5FS7XwsD$" resolve="ProcessModel" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3Tsc0h" id="3KfjMcpVxJd" role="2OqNvi">
+                  <ref role="3TtcxE" to="z439:2s0vYoqjaSx" resolve="roles" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="3KfjMcpVxJg">
+    <ref role="1M2myG" to="z439:7J5FS7XwsDQ" resolve="Task" />
+    <node concept="1N5Pfh" id="3KfjMcpVxJh" role="1Mr941">
+      <ref role="1N5Vy1" to="z439:2s0vYoqjaSr" resolve="responsible" />
+      <node concept="3dgokm" id="3KfjMcpVxJi" role="1N6uqs">
+        <node concept="3clFbS" id="3KfjMcpVxJj" role="2VODD2">
+          <node concept="3cpWs6" id="3KfjMcpVxJk" role="3cqZAp">
+            <node concept="2YIFZM" id="3KfjMcpVxJl" role="3cqZAk">
+              <ref role="37wK5l" to="o8zo:4IP40Bi3eAf" resolve="forNamedElements" />
+              <ref role="1Pybhc" to="o8zo:4IP40Bi3e_R" resolve="ListScope" />
+              <node concept="2OqwBi" id="3KfjMcpVxJm" role="37wK5m">
+                <node concept="2OqwBi" id="3KfjMcpVxJn" role="2Oq$k0">
+                  <node concept="2rP1CM" id="3KfjMcpVxJo" role="2Oq$k0" />
+                  <node concept="2Xjw5R" id="3KfjMcpVxJp" role="2OqNvi">
+                    <node concept="1xMEDy" id="3KfjMcpVxJq" role="1xVPHs">
+                      <node concept="chp4Y" id="3KfjMcpVxJr" role="ri$Ld">
+                        <ref role="cht4Q" to="z439:7J5FS7XwsD$" resolve="ProcessModel" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3Tsc0h" id="3KfjMcpVxJs" role="2OqNvi">
+                  <ref role="3TtcxE" to="z439:2s0vYoqjaSx" resolve="roles" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="3KfjMcpVxJF">
+    <ref role="1M2myG" to="z439:7J5FS7XwsDR" resolve="Decision" />
+    <node concept="1N5Pfh" id="3KfjMcpVxJG" role="1Mr941">
+      <ref role="1N5Vy1" to="z439:2s0vYoqjaSr" resolve="responsible" />
+      <node concept="3dgokm" id="3KfjMcpVxJH" role="1N6uqs">
+        <node concept="3clFbS" id="3KfjMcpVxJI" role="2VODD2">
+          <node concept="3cpWs6" id="3KfjMcpVxJJ" role="3cqZAp">
+            <node concept="2YIFZM" id="3KfjMcpVxJK" role="3cqZAk">
+              <ref role="37wK5l" to="o8zo:4IP40Bi3eAf" resolve="forNamedElements" />
+              <ref role="1Pybhc" to="o8zo:4IP40Bi3e_R" resolve="ListScope" />
+              <node concept="2OqwBi" id="3KfjMcpVxJL" role="37wK5m">
+                <node concept="2OqwBi" id="3KfjMcpVxJM" role="2Oq$k0">
+                  <node concept="2rP1CM" id="3KfjMcpVxJN" role="2Oq$k0" />
+                  <node concept="2Xjw5R" id="3KfjMcpVxJO" role="2OqNvi">
+                    <node concept="1xMEDy" id="3KfjMcpVxJP" role="1xVPHs">
+                      <node concept="chp4Y" id="3KfjMcpVxJQ" role="ri$Ld">
+                        <ref role="cht4Q" to="z439:7J5FS7XwsD$" resolve="ProcessModel" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3Tsc0h" id="3KfjMcpVxJR" role="2OqNvi">
+                  <ref role="3TtcxE" to="z439:2s0vYoqjaSx" resolve="roles" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
