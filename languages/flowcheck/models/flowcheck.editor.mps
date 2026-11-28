@@ -15,7 +15,9 @@
   </imports>
   <registry>
     <language id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor">
-      <concept id="1071666914219" name="jetbrains.mps.lang.editor.structure.ConceptEditorDeclaration" flags="ig" index="24kQdi" />
+      <concept id="1071666914219" name="jetbrains.mps.lang.editor.structure.ConceptEditorDeclaration" flags="ig" index="24kQdi">
+        <child id="1078153129734" name="inspectedCellModel" index="6VMZX" />
+      </concept>
       <concept id="1140524381322" name="jetbrains.mps.lang.editor.structure.CellModel_ListWithRole" flags="ng" index="2czfm3">
         <child id="1140524464360" name="cellLayout" index="2czzBx" />
         <child id="1140524464359" name="emptyCellModel" index="2czzBI" />
@@ -767,6 +769,10 @@
         <node concept="2iRkQZ" id="2s0vYoqjnMu" role="2czzBx" />
       </node>
       <node concept="2iRkQZ" id="2s0vYoqjnLl" role="2iSdaV" />
+    </node>
+    <node concept="3F2HdR" id="2s0vYoqpP1L" role="6VMZX">
+      <ref role="1NtTu8" to="z439:2s0vYoqjaSu" resolve="transitions" />
+      <node concept="2iRkQZ" id="2s0vYoqpPpO" role="2czzBx" />
     </node>
   </node>
 </model>
